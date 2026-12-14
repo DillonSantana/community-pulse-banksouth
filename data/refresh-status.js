@@ -1,2 +1,2 @@
 // Written by the daily refresh job. Do not edit by hand.
-window.DATA_REFRESH = {"checked_at": "2026-12-13T02:01:42Z", "run": "https://github.com/DillonSantana/community-pulse-banksouth/actions/runs/49053978354"};
+window.DATA_REFRESH = {"checked_at": "2026-12-14T01:56:03Z", "run": "https://github.com/DillonSantana/community-pulse-banksouth/actions/runs/49194727528"};
